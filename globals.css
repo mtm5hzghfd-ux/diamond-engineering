@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --ink: #0a0d12; --surface: #f5f7f8; --diamond: #75d1ff; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--surface); color: var(--ink); }
+::selection { background: var(--diamond); color: var(--ink); }
+.grid-lines { background-image: linear-gradient(rgba(255,255,255,.09) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.09) 1px, transparent 1px); background-size: 48px 48px; }
+.diamond-mark { clip-path: polygon(50% 0,100% 34%,78% 100%,22% 100%,0 34%); }
